@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – NEAT Liedwerk</title>
+<style>
+:root { color-scheme: light dark; --fg: #1d1d1f; --bg: #ffffff; --muted: #5f6368;
+  --line: #d9d9de; --accent: #2a5db0; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #e8e8ea; --bg: #16171a; --muted: #a0a3a8; --line: #33353a; --accent: #8ab4f8; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 1rem; }
+h2 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 .5rem; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: .5rem .6rem;
+  border-bottom: 1px solid var(--line); }
+th { font-weight: 600; }
+code { font-size: .9em; overflow-wrap: anywhere; }
+li { margin: .25rem 0; }
+.table-wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy – NEAT Liedwerk</h1>
+<p><strong>Last updated:</strong> November 2026</p>
+<p>This privacy policy explains which personal data the app "NEAT Liedwerk" (the "app")
+and its synchronization server process, for what purpose, and which rights you have.
+The <a href="datenschutz.html">German version</a> is legally binding.</p>
+<hr />
+<h2>1. Controller</h2>
+<p>The controller within the meaning of the General Data Protection Regulation (GDPR) is:</p>
+<p>Jonas Lange<br>
+Brahmsweg 10<br>
+82538 Geretsried<br>
+Germany<br>
+E-Mail: zbz4rx7by@mozmail.com</p>
+<hr />
+<h2>2. Principle: the app works without a server</h2>
+<p>By default the app is set up <strong>locally only</strong>. Without a server connection no account or
+registration is needed, and no personal data is transmitted to us. All content
+(songbooks, songs, notes, PDFs, audio files, ensembles, events) then stays on your device.</p>
+<p>Optionally, you can connect the app to a server, either during setup ("Continue with a
+server instead") or later under <em>Settings → Account &amp; server</em>. Only then is the data
+described in section 4 transmitted to the server. A server account requires a
+registration request that is approved by an administrator.</p>
+<hr />
+<h2>3. Purposes and legal bases</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>Legal basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Providing the user account, synchronizing your data between devices, collaboration in ensembles (messages, events, shared songbooks)</td>
+<td>Art. 6(1)(b) GDPR (contract of use)</td>
+</tr>
+<tr>
+<td>Reviewing and approving registration requests, confirming the e-mail address</td>
+<td>Art. 6(1)(b) GDPR</td>
+</tr>
+<tr>
+<td>Securing the server (device authentication, protection against abuse and attacks, malware scanning of uploaded PDFs, troubleshooting based on server logs)</td>
+<td>Art. 6(1)(f) GDPR (legitimate interest in secure and reliable operation)</td>
+</tr>
+<tr>
+<td>Local reminders for events</td>
+<td>Processed on your device only</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>4. Data processed</h2>
+<h3>4.1 On your device only (both modes)</h3>
+<p>The app stores all content locally in a database on your device and in app-internal file
+storage (PDFs, audio files). Server credentials (device key, password) are stored
+encrypted in the operating system's secure storage (Android Keystore or iOS Keychain).</p>
+<p>Song search uses a language model that runs <strong>entirely on the device</strong>; no data is
+transmitted.</p>
+<h3>4.2 Account data (server only)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Required</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Username</td>
+<td>Yes</td>
+<td>Sign-in and identification</td>
+</tr>
+<tr>
+<td>Display name</td>
+<td>Yes</td>
+<td>Shown to other ensemble members</td>
+</tr>
+<tr>
+<td>Password (stored only as a secure hash)</td>
+<td>Yes</td>
+<td>Authentication</td>
+</tr>
+<tr>
+<td>E-mail address</td>
+<td>No</td>
+<td>Confirming the address, contact regarding the account (e.g. approval)</td>
+</tr>
+<tr>
+<td>Role, upload quotas, creation and modification time</td>
+<td>–</td>
+<td>Account management</td>
+</tr>
+<tr>
+<td>Number of failed sign-ins, temporary lock</td>
+<td>–</td>
+<td>Protection against password attacks</td>
+</tr>
+</tbody>
+</table></div>
+<p>A <strong>registration request</strong> additionally transmits a region hint (derived from the
+device's language setting, e.g. "DE") and – only in the desktop versions for Windows,
+Linux and macOS – the hardware (MAC) address of a network adapter. Only the
+administrators deciding on the request see this information. The Android and iOS
+versions do not transmit a MAC address.</p>
+<h3>4.3 Content (server only)</h3>
+<ul>
+<li>Songbooks, sections, songs, personal notes, ratings and favorites</li>
+<li>PDF annotations as well as uploaded PDF and audio files</li>
+<li>Ensembles, memberships, invitations and roles</li>
+<li>Events, assignments and personal notes on events</li>
+<li>Ensemble messages, comments, poll votes and read receipts</li>
+</ul>
+<p>Within an ensemble, your display name, messages, comments, votes and participation in
+events are visible to the other members of that ensemble. Publicly shared songbooks are
+visible to other users of the server.</p>
+<h3>4.4 Device data (server only)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Device ID generated by the app (random identifier)</td>
+<td>Registering the device and linking it to the account</td>
+</tr>
+<tr>
+<td>Cryptographic device key</td>
+<td>Signed, secured communication</td>
+</tr>
+<tr>
+<td>App version</td>
+<td>Compatibility</td>
+</tr>
+</tbody>
+</table></div>
+<p>No hardware identifiers such as IMEI or advertising IDs are collected.</p>
+<h3>4.5 Server logs (server only)</h3>
+<p>Each request to the server logs: time, IP address, requested address, status code,
+amount of data transferred and the browser or app identifier (user agent). For
+troubleshooting, the content of requests and responses is logged as well; passwords,
+credentials and keys are redacted, and file uploads are not logged.</p>
+<h3>4.6 What is not collected</h3>
+<p>The app collects <strong>no</strong> location data, no contacts from the address book and no
+advertising IDs, and it contains <strong>no</strong> analytics, tracking or advertising services.</p>
+<hr />
+<h2>5. App permissions</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internet</td>
+<td>Connection to the server (only if set up) and to external addresses you provide</td>
+</tr>
+<tr>
+<td>Camera</td>
+<td>Photographing song pages (saved as PDF) and scanning QR codes for ensemble invitations</td>
+</tr>
+<tr>
+<td>Notifications</td>
+<td>Reminders for events and notices about new ensemble messages</td>
+</tr>
+<tr>
+<td>Run at startup</td>
+<td>Rescheduling local reminders after a device restart</td>
+</tr>
+<tr>
+<td>Do Not Disturb access</td>
+<td>Optionally muting the device in the full-screen lyrics view</td>
+</tr>
+<tr>
+<td>Storage (older Android versions only)</td>
+<td>Exporting files to a chosen folder</td>
+</tr>
+</tbody>
+</table></div>
+<p>Permissions are only requested when needed and can be revoked at any time in the device
+settings. Camera images are processed on the device; they only reach the server if you
+synchronize the PDF created from them.</p>
+<hr />
+<h2>6. Storage location and security</h2>
+<p>The server is operated on our own hardware in Germany. The data is
+stored in a database and in the server's file system and is backed up regularly.</p>
+<p>Safeguards:</p>
+<ul>
+<li>Connections between app and server are always encrypted (HTTPS/TLS)</li>
+<li>Passwords are stored only as a secure hash</li>
+<li>Every device additionally authenticates with a cryptographically signed device key</li>
+<li>Sign-in attempts and requests are rate-limited</li>
+<li>Uploaded PDFs are scanned for malware on the server</li>
+</ul>
+<hr />
+<h2>7. Recipients and third-party services</h2>
+<p>We do not sell data or pass it on for advertising. Data is only transmitted to third
+parties in the following cases:</p>
+<ul>
+<li><strong>Connectivity check:</strong> If a server is set up but cannot be reached, the app checks the
+  internet connection using Google test addresses (<code>clients3.google.com</code>,
+  <code>www.gstatic.com</code>, <code>connectivitycheck.android.com</code>). For technical reasons Google
+  receives the device's IP address and the time of the request. This check does not
+  take place in local-only mode.</li>
+<li><strong>External addresses:</strong> When you add or open an attachment with an external internet
+  address or tap a link, the app or the browser accesses that address. The respective
+  provider receives your IP address.</li>
+<li><strong>Device backup:</strong> Depending on your device settings, the operating system may back up
+  app data to your Google or Apple account. You control this in your device settings.</li>
+<li><strong>Notifications</strong> about new messages use a direct connection between app and server,
+  not the push services of Google or Apple.</li>
+</ul>
+<hr />
+<h2>8. Retention</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Retention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Local data on the device</td>
+<td>Until you delete it, reset the app or uninstall it</td>
+</tr>
+<tr>
+<td>Account and content data on the server</td>
+<td>Until the account is deleted</td>
+</tr>
+<tr>
+<td>Registration requests</td>
+<td>until decided, then at most 30 days</td>
+</tr>
+<tr>
+<td>Server logs</td>
+<td>30 days</td>
+</tr>
+<tr>
+<td>Backups</td>
+<td>60 days; deleted data disappears from backups at the latest when this period ends</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>9. Deleting your account and data</h2>
+<ul>
+<li><strong>In the app:</strong> <em>Settings → Account &amp; server → Delete account</em>.</li>
+<li><strong>Without the app:</strong> see the page <a href="delete-account.html">Delete account</a>: send an e-mail to
+  zbz4rx7by@mozmail.com stating your username. We carry out the deletion within
+  30 days and confirm it to you.</li>
+</ul>
+<p>Deletion removes your account, your registered devices, invitations, ensemble
+memberships, private songs and files you uploaded. Ensembles in which you are the only
+member are deleted as well. If you own an ensemble with other members, you must transfer
+ownership first (ensemble → members → transfer ownership). Songbooks you share with others remain available to them; the
+link to you is removed. Your messages and comments in ensembles that continue to exist
+remain readable for the other members but are anonymized: they are shown as "Deleted
+account", without your name and without any link to you. Your read receipts and poll
+votes are deleted.</p>
+<p>You delete local data on your device via <em>Settings → Account &amp; server → Reset app
+completely</em> or by uninstalling the app.</p>
+<hr />
+<h2>10. Your rights</h2>
+<p>You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17),
+restriction of processing (Art. 18), data portability (Art. 20) and to object to
+processing based on legitimate interests (Art. 21). Please contact the address given in
+section 1.</p>
+<ul>
+<li><strong>Export:</strong> Under <em>Settings → Data &amp; diagnostics</em> you can export your own songbooks,
+  song data, PDFs and audio files as a package and create a device backup.</li>
+<li><strong>Rectification:</strong> You can change your display name and password in the app, and your
+  e-mail address on request.</li>
+<li><strong>Disconnect from the server:</strong> You can sign out of the server at any time and keep
+  using the app locally.</li>
+</ul>
+<p>You also have the right to lodge a complaint with a data protection supervisory
+authority (Art. 77 GDPR), in particular in the country where you live.</p>
+<hr />
+<h2>11. Children and young people</h2>
+<p>The app is not specifically aimed at children. People under 16 need the consent of a
+parent or guardian for a server account. The app can be used locally without an account.</p>
+<hr />
+<h2>12. Changes</h2>
+<p>We update this privacy policy when the app or the legal requirements change. The current
+version is always available on this page and linked in the app under
+<em>Settings → Data &amp; diagnostics → Privacy policy</em>.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – NEAT Liedwerk</title>
+<style>
+:root { color-scheme: light dark; --fg: #1d1d1f; --bg: #ffffff; --muted: #5f6368;
+  --line: #d9d9de; --accent: #2a5db0; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #e8e8ea; --bg: #16171a; --muted: #a0a3a8; --line: #33353a; --accent: #8ab4f8; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 1rem; }
+h2 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 .5rem; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: .5rem .6rem;
+  border-bottom: 1px solid var(--line); }
+th { font-weight: 600; }
+code { font-size: .9em; overflow-wrap: anywhere; }
+li { margin: .25rem 0; }
+.table-wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+<h1>Datenschutzerklärung – NEAT Liedwerk</h1>
+<p><strong>Stand:</strong> November 2026</p>
+<p>Diese Datenschutzerklärung informiert darüber, welche personenbezogenen Daten die App
+„NEAT Liedwerk" (im Folgenden „App") und der zugehörige Synchronisations-Server
+verarbeiten, zu welchem Zweck und welche Rechte du hast.</p>
+<hr />
+<h2>1. Verantwortlicher</h2>
+<p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+<p>Jonas Lange<br>
+Brahmsweg 10<br>
+82538 Geretsried<br>
+Deutschland<br>
+E-Mail: zbz4rx7by@mozmail.com</p>
+<hr />
+<h2>2. Grundprinzip: Die App funktioniert ohne Server</h2>
+<p>Die App wird standardmäßig <strong>rein lokal</strong> eingerichtet. Ohne Server-Verbindung ist
+weder ein Konto noch eine Registrierung nötig, und es werden keine personenbezogenen
+Daten an uns übermittelt. Alle Inhalte (Liederbücher, Lieder, Notizen, PDFs, Audiodateien,
+Ensembles, Ereignisse) liegen dann ausschließlich auf deinem Gerät.</p>
+<p>Optional kannst du die App mit einem Server verbinden. Erst dann werden die in Abschnitt 4 beschriebenen
+Daten an den Server übertragen. Ein Server-Konto setzt eine Registrierungsanfrage
+voraus, die von einer Administratorin bzw. einem Administrator freigegeben wird.</p>
+<hr />
+<h2>3. Zwecke und Rechtsgrundlagen</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Zweck</th>
+<th>Rechtsgrundlage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bereitstellung des Benutzerkontos, Synchronisierung deiner Daten zwischen Geräten, Zusammenarbeit in Ensembles (Nachrichten, Ereignisse, geteilte Liederbücher)</td>
+<td>Art. 6 Abs. 1 lit. b DSGVO (Nutzungsverhältnis)</td>
+</tr>
+<tr>
+<td>Prüfung und Freigabe von Registrierungsanfragen, Bestätigung der E-Mail-Adresse</td>
+<td>Art. 6 Abs. 1 lit. b DSGVO</td>
+</tr>
+<tr>
+<td>Absicherung des Servers (Geräte-Authentifizierung, Schutz vor Missbrauch und Angriffen, Malware-Prüfung hochgeladener PDFs, Fehleranalyse anhand von Server-Protokollen)</td>
+<td>Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und funktionsfähigen Betrieb)</td>
+</tr>
+<tr>
+<td>Lokale Erinnerungen an Ereignisse</td>
+<td>Verarbeitung nur auf deinem Gerät</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>4. Welche Daten verarbeitet werden</h2>
+<h3>4.1 Nur auf deinem Gerät (beide Modi)</h3>
+<p>Die App speichert alle Inhalte lokal in einer Datenbank auf deinem Gerät sowie in
+einem App-internen Dateispeicher (PDFs, Audiodateien). Zugangsdaten für den Server
+(Geräteschlüssel, Passwort) liegen verschlüsselt im sicheren Speicher des Betriebssystems
+(Android Keystore bzw. iOS Keychain).</p>
+<p>Die Liedsuche nutzt ein Sprachmodell, das <strong>vollständig auf dem Gerät</strong> läuft; dabei
+werden keine Daten übertragen.</p>
+<h3>4.2 Kontodaten (nur mit Server)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Datum</th>
+<th>Pflicht</th>
+<th>Zweck</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Benutzername</td>
+<td>Ja</td>
+<td>Anmeldung und Identifikation</td>
+</tr>
+<tr>
+<td>Anzeigename</td>
+<td>Ja</td>
+<td>Darstellung gegenüber anderen Ensemble-Mitgliedern</td>
+</tr>
+<tr>
+<td>Passwort (nur als sicherer Hash gespeichert)</td>
+<td>Ja</td>
+<td>Authentifizierung</td>
+</tr>
+<tr>
+<td>E-Mail-Adresse</td>
+<td>Nein</td>
+<td>Bestätigung der Adresse, Kontakt zum Konto (z. B. bei der Freigabe)</td>
+</tr>
+<tr>
+<td>Rolle, Upload-Kontingente, Erstellungs- und Änderungszeitpunkt</td>
+<td>–</td>
+<td>Kontoverwaltung</td>
+</tr>
+<tr>
+<td>Anzahl fehlgeschlagener Anmeldungen, vorübergehende Sperre</td>
+<td>–</td>
+<td>Schutz vor Passwort-Angriffen</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mit einer <strong>Registrierungsanfrage</strong> werden zusätzlich ein Regionshinweis (aus der
+Spracheinstellung des Geräts, z. B. „DE") und – nur bei den Desktop-Versionen für
+Windows, Linux und macOS – die Hardware-Adresse (MAC-Adresse) eines Netzwerkadapters
+übermittelt. Diese Angaben sieht nur die Administration, die über die Anfrage entscheidet.
+Die Android- und iOS-Versionen übermitteln keine MAC-Adresse.</p>
+<h3>4.3 Inhalte (nur mit Server)</h3>
+<ul>
+<li>Liederbücher, Rubriken, Lieder, persönliche Notizen, Bewertungen und Favoriten</li>
+<li>PDF-Anmerkungen sowie hochgeladene PDF- und Audiodateien</li>
+<li>Ensembles, Mitgliedschaften, Einladungen und Rollen</li>
+<li>Ereignisse, Zuweisungen und persönliche Notizen zu Ereignissen</li>
+<li>Ensemble-Nachrichten, Kommentare, Abstimmungen und Lesebestätigungen</li>
+</ul>
+<p>Innerhalb eines Ensembles sind dein Anzeigename, deine Nachrichten, Kommentare,
+Abstimmungen und deine Teilnahme an Ereignissen für die anderen Mitglieder dieses
+Ensembles sichtbar. Öffentlich geteilte Liederbücher sind für andere Nutzer des Servers
+sichtbar.</p>
+<h3>4.4 Gerätedaten (nur mit Server)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Datum</th>
+<th>Zweck</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Von der App erzeugte Geräte-ID (zufällige Kennung)</td>
+<td>Registrierung und Zuordnung des Geräts zum Konto</td>
+</tr>
+<tr>
+<td>Kryptographischer Geräteschlüssel</td>
+<td>Signierte, abgesicherte Kommunikation</td>
+</tr>
+<tr>
+<td>App-Version</td>
+<td>Kompatibilität</td>
+</tr>
+</tbody>
+</table></div>
+<p>Es werden keine Hardware-Kennungen wie IMEI oder Werbe-IDs erhoben.</p>
+<h3>4.5 Server-Protokolle (nur mit Server)</h3>
+<p>Bei jedem Zugriff auf den Server werden protokolliert: Zeitpunkt, IP-Adresse,
+aufgerufene Adresse, Statuscode, übertragene Datenmenge und die Kennung des
+Browsers bzw. der App (User-Agent). Zur Fehleranalyse werden außerdem Inhalte von
+Anfragen und Antworten protokolliert; Passwörter, Anmeldedaten und Schlüssel werden
+dabei unkenntlich gemacht, Dateiuploads werden nicht protokolliert.</p>
+<h3>4.6 Was nicht erhoben wird</h3>
+<p>Die App erhebt <strong>keine</strong> Standortdaten, keine Kontakte aus dem Adressbuch, keine
+Werbe-IDs und enthält <strong>keine</strong> Analyse-, Tracking- oder Werbedienste.</p>
+<hr />
+<h2>5. Berechtigungen der App</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Berechtigung</th>
+<th>Zweck</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internet</td>
+<td>Verbindung zum Server (nur wenn eingerichtet) und zu von dir angegebenen externen Adressen</td>
+</tr>
+<tr>
+<td>Kamera</td>
+<td>Fotografieren von Liedseiten (werden als PDF gespeichert) und Scannen von QR-Codes für Ensemble-Einladungen</td>
+</tr>
+<tr>
+<td>Benachrichtigungen</td>
+<td>Erinnerungen an Ereignisse und Hinweise auf neue Ensemble-Nachrichten</td>
+</tr>
+<tr>
+<td>Start nach Geräteneustart</td>
+<td>Erneutes Planen der lokalen Erinnerungen</td>
+</tr>
+<tr>
+<td>Zugriff auf „Nicht stören"</td>
+<td>Optionales Stummschalten des Geräts in der Vollbild-Liedtextansicht</td>
+</tr>
+<tr>
+<td>Speicher (nur ältere Android-Versionen)</td>
+<td>Export von Dateien in einen gewählten Ordner</td>
+</tr>
+</tbody>
+</table></div>
+<p>Berechtigungen werden erst bei Bedarf angefragt und können jederzeit in den
+Geräteeinstellungen entzogen werden. Kamerabilder werden auf dem Gerät verarbeitet;
+sie gelangen nur dann auf den Server, wenn du das daraus erstellte PDF synchronisierst.</p>
+<hr />
+<h2>6. Speicherort und Sicherheit</h2>
+<p>Der Server wird auf eigener Hardware in Deutschland betrieben.
+Die Daten werden in einer Datenbank und im Dateisystem des Servers gespeichert und
+regelmäßig gesichert.</p>
+<p>Schutzmaßnahmen:</p>
+<ul>
+<li>Verbindungen zwischen App und Server ausschließlich verschlüsselt (HTTPS/TLS)</li>
+<li>Passwörter nur als sicherer Hash gespeichert</li>
+<li>Jedes Gerät authentifiziert sich zusätzlich mit einem kryptographisch signierten Geräteschlüssel</li>
+<li>Begrenzung von Anmeldeversuchen und Anfragen</li>
+<li>Hochgeladene PDFs werden auf dem Server auf Schadsoftware geprüft</li>
+</ul>
+<hr />
+<h2>7. Empfänger und Dienste Dritter</h2>
+<p>Wir verkaufen keine Daten und geben sie nicht zu Werbezwecken weiter. Eine Übermittlung
+an Dritte findet nur in folgenden Fällen statt:</p>
+<ul>
+<li><strong>Verbindungsprüfung:</strong> Ist ein Server eingerichtet, aber nicht erreichbar, prüft die
+  App die Internetverbindung über Prüfadressen von Google
+  (<code>clients3.google.com</code>, <code>www.gstatic.com</code>, <code>connectivitycheck.android.com</code>). Dabei
+  erhält Google technisch bedingt die IP-Adresse des Geräts und den Zeitpunkt der
+  Anfrage. Im rein lokalen Modus findet diese Prüfung nicht statt.</li>
+<li><strong>Externe Adressen:</strong> Wenn du einen Anhang mit externer Internet-Adresse hinzufügst
+  oder öffnest bzw. einen Link antippst, ruft die App bzw. der Browser diese Adresse
+  auf. Der jeweilige Anbieter erhält dabei deine IP-Adresse.</li>
+<li><strong>Geräte-Backup:</strong> Je nach deinen Geräteeinstellungen kann das Betriebssystem
+  App-Daten in deinem Google- bzw. Apple-Konto sichern. Das steuerst du in den
+  Einstellungen deines Geräts.</li>
+<li><strong>Benachrichtigungen</strong> über neue Nachrichten laufen über eine direkte Verbindung
+  zwischen App und Server, nicht über Push-Dienste von Google oder Apple.</li>
+</ul>
+<hr />
+<h2>8. Speicherdauer</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Daten</th>
+<th>Dauer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lokale Daten auf dem Gerät</td>
+<td>Bis du sie löschst, die App zurücksetzt oder deinstallierst</td>
+</tr>
+<tr>
+<td>Konto- und Inhaltsdaten auf dem Server</td>
+<td>Bis zur Löschung des Kontos</td>
+</tr>
+<tr>
+<td>Registrierungsanfragen</td>
+<td>bis zur Entscheidung, danach höchstens 30 Tage</td>
+</tr>
+<tr>
+<td>Server-Protokolle</td>
+<td>30 Tage</td>
+</tr>
+<tr>
+<td>Datensicherungen</td>
+<td>60 Tage; gelöschte Daten verschwinden spätestens mit Ablauf dieser Frist auch aus den Sicherungen</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>9. Konto und Daten löschen</h2>
+<ul>
+<li><strong>In der App:</strong> <em>Einstellungen → Konto &amp; Server → Konto löschen</em>.</li>
+<li><strong>Ohne App:</strong> Wie das geht, steht auf der Seite <a href="konto-loeschen.html">Konto löschen</a>:
+  per E-Mail an zbz4rx7by@mozmail.com mit deinem Benutzernamen. Wir führen die Löschung
+  innerhalb von 30 Tagen durch.</li>
+</ul>
+<p>Bei der Löschung werden dein Konto, deine registrierten Geräte, Einladungen,
+Ensemble-Mitgliedschaften, private Lieder und von dir hochgeladene Dateien entfernt.
+Ensembles, in denen du das einzige Mitglied bist, werden mitgelöscht. Bist du Eigentümerin
+bzw. Eigentümer eines Ensembles mit weiteren Mitgliedern, musst du die Eigentümerschaft
+vorher übertragen (Ensemble → Mitglieder → Eigentümerschaft übertragen). Liederbücher,
+die du mit anderen teilst, bleiben für diese erhalten; die Verknüpfung zu dir wird
+entfernt. Deine Nachrichten und Kommentare in Ensembles, die weiter bestehen, bleiben
+für die anderen Mitglieder lesbar, werden aber anonymisiert: Sie erscheinen als
+„Gelöschtes Konto", ohne Namen und ohne Verknüpfung zu dir. Deine Lesebestätigungen
+und Abstimmungen werden gelöscht.</p>
+<p>Lokale Daten auf deinem Gerät löschst du über <em>Einstellungen → Konto &amp; Server →
+App komplett zurücksetzen</em> oder durch Deinstallation der App.</p>
+<hr />
+<h2>10. Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung
+(Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20)
+und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21).
+Wende dich dazu an die in Abschnitt 1 genannte Adresse.</p>
+<ul>
+<li><strong>Export:</strong> Unter <em>Einstellungen → Daten &amp; Diagnose</em> kannst du deine eigenen Liederbücher,
+  Lieddaten, PDFs und Audiodateien als Paket exportieren sowie eine Gerätesicherung
+  erstellen.</li>
+<li><strong>Berichtigung:</strong> Anzeigename und Passwort kannst du in der App ändern, die E-Mail-Adresse auf Anfrage.</li>
+<li><strong>Server-Verbindung trennen:</strong> Du kannst dich jederzeit vom Server abmelden und die
+  App lokal weiterverwenden.</li>
+</ul>
+<p>Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren
+(Art. 77 DSGVO), insbesondere in dem Land deines Aufenthaltsorts.</p>
+<hr />
+<h2>11. Kinder und Jugendliche</h2>
+<p>Die App richtet sich nicht gezielt an Kinder. Für ein Server-Konto müssen Personen unter
+16 Jahren die Einwilligung eines Erziehungsberechtigten haben. Die lokale Nutzung ist
+ohne Konto möglich.</p>
+<hr />
+<h2>12. Änderungen</h2>
+<p>Wir passen diese Datenschutzerklärung an, wenn sich die App oder die rechtlichen
+Anforderungen ändern. Die jeweils aktuelle Fassung ist auf dieser Seite
+abrufbar und in der App unter <em>Einstellungen → Daten &amp; Diagnose → Datenschutzerklärung</em>
+verlinkt. <a href="privacy.html">English version</a></p>
+</main>
+</body>
+</html>
